@@ -134,7 +134,7 @@ Turn it on once setup is done. With Protection on:
 - Changing the clock or time zone can't skip a lock.
 - If the phone stops the lock engine, Tuck restarts it.
 - **Block quick uninstalls:** Tuck can become a device admin app (with no admin powers), so it can't be uninstalled on a whim.
-- **In a real emergency**, a 30-minute emergency unlock drops all the shields.
+- **In a real emergency**, type a sentence and wait 1 hour: then you can switch off the lock engine for 15 minutes. Uninstalling Tuck isn't part of that. It needs Protection turned off, which takes 24 hours.
 
 <br clear="right">
 
