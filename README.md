@@ -166,6 +166,8 @@ Tuck walks you through each step, in order:
 4. **Your phone's own step** on Xiaomi, Samsung, Vivo, Oppo, Realme, OnePlus and others, so the phone doesn't switch Tuck off at night.
 5. **Notifications**, so Tuck can warn you if the lock engine stops.
 
+Then **My reasons** opens, and Mini points out where to write and a few reasons to start from. Write them while your head is clear, or skip for now and add them later from Safety.
+
 <br clear="right">
 
 ## Privacy
