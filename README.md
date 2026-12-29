@@ -133,6 +133,7 @@ Turn it on once setup is done. With Protection on:
 - Making Tuck **less** strict waits **24 hours**; making it stricter is instant.
 - Changing the clock or time zone can't skip a lock.
 - If the phone stops the lock engine, Tuck restarts it.
+- Protection won't turn on while the lock engine has a volume-key shortcut, because that would be an instant off switch.
 - **Block quick uninstalls:** Tuck can become a device admin app (with no admin powers), so it can't be uninstalled on a whim.
 - **In a real emergency**, type a sentence and wait 1 hour: then you can switch off the lock engine for 15 minutes. Uninstalling Tuck isn't part of that. It needs Protection turned off, which takes 24 hours.
 
@@ -161,7 +162,7 @@ Someone you trust gets a normal SMS from your number when you unlock early, try 
 Tuck walks you through each step, in order:
 
 1. **Allow restricted settings** (Android 13 and newer). Tuck isn't from the Play Store, so Android hides its Accessibility switch at first.
-2. **Turn on the lock engine:** Accessibility › Downloaded apps › **Tuck lock engine** › On. Tuck uses Android's Accessibility service only to see which app is opening, and with Protection on, to recognise the few Settings pages that could switch it off. It never reads other apps, and nothing leaves your phone.
+2. **Turn on the lock engine:** Accessibility › Downloaded apps › **Tuck lock engine** › On. Leave its shortcut off: it could switch Tuck off by accident. Tuck uses Android's Accessibility service only to see which app is opening, and with Protection on, to recognise the few Settings pages that could switch it off. It never reads other apps, and nothing leaves your phone.
 3. **Keep Tuck awake**, so Android doesn't stop it in the background.
 4. **Your phone's own step** on Xiaomi, Samsung, Vivo, Oppo, Realme, OnePlus and others, so the phone doesn't switch Tuck off at night.
 5. **Notifications**, so Tuck can warn you if the lock engine stops.
